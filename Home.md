@@ -8,6 +8,7 @@ This information is up to date as of Dec. 2, 2024 and corresponds to tag [dc1236
 1. Clone the "**AQM-Workflow**" branch of the authoritative repository: 
    ```
    git clone https://github.com/NOAA-EMC/AQM-Workflow.git
+   git submodule update --init --recursive
    cd sorc
    ```
 
