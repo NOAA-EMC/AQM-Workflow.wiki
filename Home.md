@@ -13,9 +13,17 @@ This information is up to date as of Dec. 2, 2024 and corresponds to tag [dc1236
 
 2. Build the app:
    - Air Quality Modeling (coupled):
+   machine_name = `hera`, `wcoss2`, or `gaeac6`
    ```
-   ./app_build.sh -a=ATMAQ -p=<machine_name> (hera, wcoss2, gaeac6)
+   ./app_build.sh -a=ATMAQ -p=<machine_name> 
    ```
+3. Set up the user-specific configuration:
+
+4. Load the Python environment for the workflow:
+
+5. Generate the workflow:
+
+6. Run the workflow:
 
 #### THIS IS A WORK IN PROGRESS ####
 Please understand this is not a finished version yet.
