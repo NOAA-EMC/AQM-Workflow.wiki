@@ -1,6 +1,6 @@
 # Welcome to the AQM-Workflow Wiki! #
 
-This information is up to date as of Dec. 2, 2024 and corresponds to tag [dc1236c](https://github.com/NOAA-EMC/AQM-Workflow/commit/dc1236c4a4ab54d07c6c72a9a97902b807ac2ea1). We are working on making this available on `Hera`, `WCOSS2`, and `Gaea C6`.
+This information is up to date as of Dec. 2, 2024 and corresponds to tag [dc1236c](https://github.com/NOAA-EMC/AQM-Workflow/commit/dc1236c4a4ab54d07c6c72a9a97902b807ac2ea1). We are working on availability on the following machines: `Hera`, `WCOSS2`, and `Gaea C6`.
 
 
 ## Quick Start Guide ##
