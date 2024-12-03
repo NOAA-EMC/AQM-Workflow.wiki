@@ -13,7 +13,7 @@ This information is up to date as of Dec. 2, 2024 and corresponds to tag [dc1236
 
 2. Build the app:
    - Air Quality Modeling (coupled):
-   machine_name = `hera`, `wcoss2`, or `gaeac6`
+   - machine_name = `hera`, `wcoss2`, or `gaeac6`
    ```
    ./app_build.sh -a=ATMAQ -p=<machine_name> 
    ```
