@@ -1,6 +1,6 @@
 # Welcome to the AQM-Workflow Wiki! #
 
-This information is up to date as of Dec. 2, 2024 and corresponds to tag [dc1236c](https://github.com/NOAA-EMC/AQM-Workflow/commit/dc1236c4a4ab54d07c6c72a9a97902b807ac2ea1). We are working on availability on the following machines: `Hera`, `WCOSS2`, and `Gaea C6`.
+This information is up to date as of February 5, 2024 and corresponds to tag [[47510ef](https://github.com/NOAA-EMC/AQM-Workflow/commit/47510efa500be81bd99ba28d2a6aba603ba89105)]. We are working on availability on the following machines: `WCOSS2` and `Gaea C6`. Currently, AQM-Workflow only works on `WCOSS2`. 
 
 
 ## Quick Start Guide ##
@@ -14,7 +14,7 @@ This information is up to date as of Dec. 2, 2024 and corresponds to tag [dc1236
 
 2. Build the app:
    - Air Quality Modeling (coupled):
-   - machine_name = `hera`, `wcoss2`, or `gaeac6`
+   - machine_name = `wcoss2`, or `gaeac6`
    ```
    ./app_build.sh -a=ATMAQ -p=<machine_name> 
    ```
