@@ -11,6 +11,10 @@ This information is up to date as of February 5, 2024 and corresponds to tag [[4
    git submodule update --init --recursive
    cd sorc
    ```
+   OR follow instructions in GETTING_STARTED.md:
+   ```
+   cat GETTING_STARTED.md
+   ```
 
 2. Build the app:
    - Air Quality Modeling (coupled):
@@ -18,6 +22,8 @@ This information is up to date as of February 5, 2024 and corresponds to tag [[4
    ```
    ./app_build.sh -a=ATMAQ -p=<machine_name> 
    ```
+
+
 3. Set up the user-specific configuration:
 
 4. Load the Python environment for the workflow:
