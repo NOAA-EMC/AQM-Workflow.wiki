@@ -21,8 +21,7 @@ This information is up to date as of February 5, 2024 and corresponds to tag [[4
    OR follow instructions in GETTING_STARTED.md:
    ```
    cat GETTING_STARTED.md
-   ```
-   and follow instructions 
+   ``` 
 
 3. Set up the user-specific configuration:
 
