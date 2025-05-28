@@ -9,7 +9,7 @@ This information is up to date as of February 5, 2024 and corresponds to tag [[4
    ```
    git clone https://github.com/NOAA-EMC/AQM-Workflow.git
    git submodule update --init --recursive
-   cd sorc
+   cd AQM-Workflow/sorc
    ```
 
 2. Build the app:
